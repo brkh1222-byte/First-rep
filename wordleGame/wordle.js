@@ -5,7 +5,7 @@ const enterBtn = document.querySelector(".enterBtn");
 const newGameBtn = document.querySelector("body > button");
 const congratulations = document.querySelector(".congrats");
 let currentTileIndex = 0;
-const secretWord = "APPLE";
+const secretWord = "BLACK";
 
 function addLetter(letter) {
   if (currentTileIndex >= tiles.length) return;
