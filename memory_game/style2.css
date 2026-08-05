@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  height: 100vh;
+  background-color: #ff689a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+}
+body > p {
+  color: black;
+  font-size: 20px;
+}
+.congrats {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  color: rgb(227, 227, 227);
+  background-color: #46061c;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+.container div {
+  width: 200px;
+  height: 200px;
+  border: none;
+  border-radius: 12px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 80px;
+}
+.container div.matched {
+  background-color: #2ecc71;
+  color: white;
+  pointer-events: none;
+}
+.reset {
+  border: none;
+  width: 200px;
+  height: 80px;
+  border-radius: 30px;
+  background-color: #68122e;
+  color: white;
+  font-size: 30px;
+  font-family: "Courier New", Courier, monospace;
+}
+.title {
+  color: white;
+  font-size: 50px;
+  font-family: "Courier New", Courier, monospace;
+}
+.congrats {
+  color: white;
+  font-size: 100px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.reset:hover {
+  background-color: #46061c;
+}
+.container div:hover {
+  background-color: #ffffffec;
+}
