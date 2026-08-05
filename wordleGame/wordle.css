@@ -15,6 +15,13 @@ body h1 {
   font-size: 70px;
   color: rgb(255, 255, 255);
 }
+.congrats {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+}
 .board {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -30,6 +37,13 @@ body h1 {
   justify-content: center;
   align-items: center;
   box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  transition:
+    transform 0.5s ease,
+    background-color 0.5s ease,
+    color 0.25s ease;
+}
+.board div.flip {
+  transform: rotateY(90deg);
 }
 
 .keyboard {
@@ -62,7 +76,7 @@ body h1 {
 }
 .row1 button {
   border: 1px solid grey;
-  background-color: beige;
+  background-color: rgb(255, 255, 239);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -72,7 +86,7 @@ body h1 {
 }
 .row2 button {
   border: 1px solid grey;
-  background-color: beige;
+  background-color: rgb(255, 255, 239);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -82,7 +96,7 @@ body h1 {
 }
 .row3 button {
   border: 1px solid grey;
-  background-color: beige;
+  background-color: rgb(255, 255, 239);
   display: flex;
   justify-content: center;
   align-items: center;
